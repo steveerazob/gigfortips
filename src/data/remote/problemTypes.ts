@@ -1,0 +1,28 @@
+const PREFIX = "urn:gigfortips:problem:";
+
+export const ProblemType = {
+  validation: `${PREFIX}validation-error`,
+  emailTaken: `${PREFIX}email-taken`,
+  invalidCredentials: `${PREFIX}invalid-credentials`,
+  tooManyRequests: `${PREFIX}too-many-requests`,
+  authRequired: `${PREFIX}auth-required`,
+  sessionExpired: `${PREFIX}session-expired`,
+  refreshTokenInvalid: `${PREFIX}refresh-token-invalid`,
+  emailNotVerified: `${PREFIX}email-not-verified`,
+  emailAlreadyVerified: `${PREFIX}email-already-verified`,
+  verificationCodeInvalid: `${PREFIX}verification-code-invalid`,
+  verificationCodeExpired: `${PREFIX}verification-code-expired`,
+  userNotFound: `${PREFIX}user-not-found`,
+  gigNotFound: `${PREFIX}gig-not-found`,
+  ownGig: `${PREFIX}own-gig`,
+  notGigOwner: `${PREFIX}not-gig-owner`,
+  notGigWorker: `${PREFIX}not-gig-worker`,
+  gigAlreadyAccepted: `${PREFIX}gig-already-accepted`,
+  gigAlreadyReleased: `${PREFIX}gig-already-released`,
+  gigNotInProgress: `${PREFIX}gig-not-in-progress`,
+  gigNotCompleted: `${PREFIX}gig-not-completed`,
+  gigAlreadyRated: `${PREFIX}gig-already-rated`,
+  invalidPageToken: `${PREFIX}invalid-page-token`,
+  idempotencyKeyInvalid: `${PREFIX}idempotency-key-invalid`,
+  idempotencyKeyReused: `${PREFIX}idempotency-key-reused`,
+} as const;
